@@ -6,10 +6,10 @@ Created by Alejo Ruiz Camauer
 # TECH 4397 - SPECIAL PROBLEMS - FALL 2026 - TEXAS STATE UNIVERSITY
 
 Authors:
-- Alejo Ruiz Camauer (Undergraduate) 
-- Gia Spencer (Undergraduate)
-- Saul Gonzalez (Undergraduate)
-- Skylar Dudley (Undergraduate)
+- Alejo Ruiz Camauer (Undergraduate, fall 2026) 
+- Gia Spencer (Undergraduate, fall 2026)
+- Saul Gonzalez (Undergraduate, fall 2026)
+- Skylar Dudley (Undergraduate, fall 2026)
 
 - Shashank Musunooru (Graduate, original thesis author)
 
