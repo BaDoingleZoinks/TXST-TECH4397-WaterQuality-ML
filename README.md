@@ -14,8 +14,8 @@ Authors:
 - Shashank Musunooru (Graduate, original thesis author)
 
 - Rodney Raymond Okanya (Research Associate, Department of Engineering Technology)
-- Dr. Meysam Khaleghian (Course Overseer)
-- Dr. Junseo Choi (Course Overseer)
+- Dr. Meysam Khaleghian (Associate Professor, Department of Engineering Technology - Course Overseer)
+- Dr. Junseo Choi (Assistant Professor, Department of Engineering Technology - Course Overseer)
 
 ---
 
